@@ -16,8 +16,12 @@ Finding Initial objectives.
 6 UI design
 7 Both frontend and backend of the Admin registration and login part, and frontend of the user side.
 
+
+***
+
+
 Action	Allocated team member(s)	Deadline
-Action-1	
+Action-1	`
 Action-2	
 Action-3	
 Action-4	
