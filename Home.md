@@ -1,5 +1,9 @@
 # Home
 
+## Introduction to BUP E-Wallet
+Visit us here ...
+We will create a website for BUPians collaborating with the Vistae Cafeteria where customer can pay online and can buy food avoiding queue.
+
 ## Features
 User have to create an account to access BUP E-Wallet.
 Once account is created, user can login next time.
