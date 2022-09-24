@@ -17,7 +17,10 @@ Admin can add, read, update, delete (crud) products, and add valid users to the 
 To order a product, user need to provide details info. Then choose payment-method. We provide Bkash, Tcash and Nagad for recharging user account and pay through user's account.
 
 ## Database
-Me use Xampp to connect our mySQL to the website using local host.
+We use Xampp to connect our mySQL to the website using local host.
+
+
+***
 
 Humaira Tabassum Mohima
 Department of Information and Communication Technology
