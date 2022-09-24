@@ -1,4 +1,3 @@
-# Home
 
 ## Introduction to BUP E-Wallet
 Visit us here ...
