@@ -6,18 +6,39 @@ Attendees: Ayesha Rahman(AR), Humaira Tabassum Mohima(HM), Ishtiak Khan Kabbo(IK
 Start Time: 10:00 PM
 End Time: 11:00 PM
 
-## Decisions
-Decisions about who will take which features for sprint-1
+### Decisions
+• Finding initial objectives
 
-## Actions
-1 Create Trello board 
-2 Create slack account
-3 Create GitHub repo
-4 Git Bash install
-5 Document project details in GitHub wiki pages
-6 Both frontend and backend of the Admin registration and login part, and frontend of the user side.
+• Discuss Sprint-1 backlog
 
-![action](https://user-images.githubusercontent.com/89738019/192149636-1a7c7da2-42e9-48da-ab0a-dc6d68c2f2bb.PNG)
+• Decisions about who will take which features for sprint-1
+
+### Actions
+1. Create Trello board, slack account, and GitHub repo
+
+2. Install Git Bash 
+
+3. Document project details in GitHub wiki pages
+
+4. Discussed about 4 features for sprint 1
+
+5. Both frontend and backend of the Admin registration and login part, and frontend of the user side
+
+### Features
+• Login/ Register Account
+
+• Food Section
+
+• Order 
+
+• Recharge
+
+• Admin Dashboard
+
+
+![Capturef](https://user-images.githubusercontent.com/89738019/192150478-e8776a32-f208-48eb-99d7-34b80c9cbe86.PNG)
+
+
 
 
 
