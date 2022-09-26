@@ -1,9 +1,13 @@
 Date/Location: 25-September-2022, ZOOM
+
 Attendees: Ayesha Rahman(AR), Humaira Tabassum Mohima(HM), Ishtiak Khan Kabbo(IK), Israt Ireen Aunkona(IA)
 Start Time: 8:30 PM
+
+
 End Time: 10:30 PM
 
 Decisions
+
 Documentation project details
 
 
