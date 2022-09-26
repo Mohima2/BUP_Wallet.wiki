@@ -23,10 +23,3 @@ To order a product, user need to provide details info. Then choose payment-metho
 We use Xampp to connect our mySQL to the website using local host.
 
 
-***
-
-Humaira Tabassum Mohima
-Department of Information and Communication Technology
-Bangladesh University of Professionals(BUP)
-Email: [humairatabassummohima@gmail.com](mailto:humairatabassummohima@gmail.com)
-
