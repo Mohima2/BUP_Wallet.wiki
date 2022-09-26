@@ -188,7 +188,9 @@ The system will provide a high level of safety as this will only be used for mon
 
 ### 5.4 Security Requirements
 *The system must use a secured database.
+
 *Normal users can just access the general information, but they cannot edit or modify anything except their personal information or contact information.
+
 *The system will have records of who used it as the system will have access to be viewed by students, vendors, and bank authorities.  
 
 
