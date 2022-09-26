@@ -1,26 +1,15 @@
-Date/Location: 19-Dec-2022 at 9:30 PM in ZOOM
+Date/Location: 21-September-2022, ZOOM
+Attendees: Ayesha Rahman(AR), Humaira Tabassum Mohima(HM), Ishtiak Khan Kabbo(IK), Israt Ireen Aunkona(IA)
+Start Time: 8:30 PM
+End Time: 10:30 PM
 
-**Information Updates/Reminders**
+Decisions
 
-=============================
 
-Next 18-Jan-2022 -- 26-Jan-2022 is for Sprint-1
 
-Everyone should be able to use
+Actions
 
-GitHub wiki’s
-Trello
-Slack
 
-**Decisions Needed**
 
-================
-
-No decision needed
-
-**General Items**
-
-=============
-
-Every member needs to be added to the GitHub repository as a collaborator.
-Features for Sprint-1 need to be discussed
+2. Given Task 1
+3. Discussed 5 features for sprint 1
