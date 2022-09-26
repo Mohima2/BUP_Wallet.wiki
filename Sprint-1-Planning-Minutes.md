@@ -29,15 +29,14 @@ End Time: 11:00 PM
 
 • Food Section
 
-• Order 
-
-• Recharge
+• Order & Recharge
 
 • Admin Dashboard
 
+• Documentation
 
-![Capturef](https://user-images.githubusercontent.com/89738019/192150478-e8776a32-f208-48eb-99d7-34b80c9cbe86.PNG)
 
+![r](https://user-images.githubusercontent.com/96844854/192214802-681b6f44-0091-4203-bab2-38260bd1ea67.PNG)
 
 
 
