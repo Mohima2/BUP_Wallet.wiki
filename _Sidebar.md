@@ -9,5 +9,5 @@
 * [Sprint1 Meeting Agenda](https://github.com/Mohima2/BUP_Wallet/wiki/Meeting)
 * [Sprint1 Meeting Minutes](https://github.com/Mohima2/BUP_Wallet/wiki/Sprint-1-Planning-Minutes)
 
-* [Meeting2 Agenda](https://github.com/Mohima2/BUP_Wallet/wiki/Meeting-2)
+* [Meeting2 Agenda]()
 * [Meeting2 Minutes](https://github.com/Mohima2/BUP_Wallet/wiki/Meeting-2)
