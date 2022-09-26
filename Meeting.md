@@ -2,9 +2,9 @@ Date/Location: 16-September-2022 at 10:00 PM in ZOOM
 
 ## Information Updates/Reminders
 
-The next 6-8 weeks, we are going to work on a project.
+The next 2 weeks, we are going to work on a project.
 
-Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
+Everyone should be able to use git, GitHub wiki, Trello, and Slack.
 
 ## Decisions Needed
 
