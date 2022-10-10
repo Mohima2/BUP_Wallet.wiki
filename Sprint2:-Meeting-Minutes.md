@@ -28,7 +28,7 @@ Features
 
 • Admin Account Info(Backend)
 
-• Admin Recharge, Loan(Backend)
+• Student Account(Backend)
 
 • Admin Login(Backend)
 
