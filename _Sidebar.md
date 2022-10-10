@@ -15,5 +15,5 @@
 * [Sprint2 Meeting Agenda](https://github.com/Mohima2/BUP_Wallet/wiki/Sprint2:-Meeting-Agenda)
 * [Sprint2 Meeting Minutes](https://github.com/Mohima2/BUP_Wallet/wiki/Sprint2:-Meeting-Minutes)
 
-* [Meeting4 Agenda]()
+* [Meeting4 Agenda](https://github.com/Mohima2/BUP_Wallet/wiki/Meeting-4-Agenda)
 * [Meeting4 Minutes]()
