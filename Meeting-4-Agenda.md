@@ -1,7 +1,8 @@
-Information Updates/Reminders
-The time duration for the second sprint is from 27 September, 2022 to 15 October, 2022.
+Date/Location: 06-Octobar-2022, ZOOM
 
-Sprint 2 evaluation 16 October, 2022.
+Attendees: Ayesha Rahman(AR), Humaira Tabassum Mohima(HM), Ishtiak Khan Kabbo(IK), Israt Ireen Aunkona(IA) Start Time: 9:30 PM
+
+End Time: 10:00 PM
 
 Decisions Needed
 Decisions are made about the functionalities the team should work on during the period of the second sprint from the project backlog. The decisions should be take spontaneously so that it can be done due time.
