@@ -33,5 +33,5 @@ Features
 • Admin Login(Backend)
 
 • Documentation
-![A](https://user-images.githubusercontent.com/89635546/193519946-fba694ef-359b-4021-b57f-b5b2e1a43ccc.JPG)
 
+![Task Allocation](https://user-images.githubusercontent.com/75424250/194808359-3544419d-c384-42a1-87a3-52121044ccef.jpg)
