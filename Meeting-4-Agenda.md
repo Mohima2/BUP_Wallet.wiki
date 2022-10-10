@@ -1,4 +1,4 @@
-nformation Updates/Reminders
+Information Updates/Reminders
 The time duration for the second sprint is from 27 September, 2022 to 15 October, 2022.
 
 Sprint 2 evaluation 16 October, 2022.
